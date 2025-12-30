@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Cauê Franco</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Cauê<span>.Dev</span></a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#experiencia">Experiência</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato" class="btn-nav">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">Backend & Automação</span>
+                <h1>Olá! Sou <span class="highlight">Cauê Franco</span></h1>
+                <h2>Desenvolvedor de Software</h2>
+                <p>Especialista em criar sistemas escaláveis, APIs robustas e automações inteligentes com IA Generativa.</p>
+                <div class="hero-btns">
+                    <a href="#projetos" class="btn btn-primary">Ver Projetos <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contato" class="btn btn-outline">Falar comigo</a>
+                </div>
+                
+                <div class="social-hero">
+                    <a href="https://github.com/cauedev30" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/cauefranco01" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:cauefranco01@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="perfil.jpeg" alt="Foto de Cauê Franco">
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Sou um <strong>Desenvolvedor Backend</strong> focado em automação de processos e criação de sistemas escaláveis. 
+                        Atualmente graduando em Análise e Desenvolvimento de Sistemas pela UNIPÊ (2025–2027).
+                    </p>
+                    <p>
+                        Minha paixão é conectar tecnologias para resolver problemas reais, utilizando Python, APIs REST e workflows inteligentes.
+                        Possuo nível intermediário de inglês e sou nativo em português.
+                    </p>
+                    
+                    <div class="skills-container">
+                        <h3>Minhas Habilidades</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                            <span class="skill-tag"><i class="fas fa-server"></i> Django</span>
+                            <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
+                            <span class="skill-tag"><i class="fas fa-globe"></i> API REST</span>
+                            <span class="skill-tag"><i class="fas fa-project-diagram"></i> N8n</span>
+                            <span class="skill-tag"><i class="fas fa-bolt"></i> Make</span>
+                            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiencia" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Experiência Profissional</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Out/2025 - Atual</div>
+                    <div class="timeline-content">
+                        <h3>Estagiário em Automação</h3>
+                        <h4>GeniAI</h4>
+                        <p>
+                            Responsável por todo o ciclo de automação, da análise ao desenvolvimento.
+                            Trabalho ativamente com <strong>IA Generativa no N8n</strong>, integrações via APIs e Webhooks.
+                            Gerenciamento de contas WABA (WhatsApp Business API) e organização de portfólios digitais.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="section">
+        <div class="container">
+            <h2 class="section-title">Meus Projetos</h2>
+            <div class="projects-grid">
+                
+                <article class="project-card">
+                    <div class="card-header">
+                        <i class="fas fa-bread-slice project-icon"></i>
+                        <h3>Gerenciador de Produtos</h3>
+                        <span>Bakery API</span>
+                    </div>
+                    <div class="card-body">
+                        <p>Aplicação backend para gestão eficiente de inventário de padaria. Inclui CRUD completo e conversão de valores (Real/Dólar) em tempo real.</p>
+                        <ul class="tech-stack">
+                            <li>Python</li>
+                            <li>Django REST</li>
+                            <li>SQLite3</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/cauedev30" target="_blank" class="btn-link">Ver no GitHub <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="card-header">
+                        <i class="fas fa-robot project-icon"></i>
+                        <h3>Automação de Leads</h3>
+                        <span>N8n Workflow</span>
+                    </div>
+                    <div class="card-body">
+                        <p>Workflow middleware para processamento, validação via script JS e roteamento de leads. Integração entre Forms, Google Sheets e Gmail.</p>
+                        <ul class="tech-stack">
+                            <li>N8n</li>
+                            <li>JavaScript</li>
+                            <li>Google APIs</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/cauedev30" target="_blank" class="btn-link">Ver Repositório <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section bg-light">
+        <div class="container contact-container">
+            <h2 class="section-title">Vamos Conversar?</h2>
+            <p>Estou disponível para novos projetos e oportunidades na área de backend e automação.</p>
+            
+            <div class="contact-cards">
+                <a href="mailto:cauefranco01@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>cauefranco01@gmail.com</p>
+                </a>
+                
+                <a href="https://www.linkedin.com/in/cauefranco01" target="_blank" class="contact-card">
+                    <i class="fab fa-linkedin"></i>
+                    <h3>LinkedIn</h3>
+                    <p>@cauefranco01</p>
+                </a>
+                
+                <a href="https://github.com/cauedev30" target="_blank" class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                    <p>@cauedev30</p>
+                </a>
+                
+                <a href="https://wa.me/5583987468188" target="_blank" class="contact-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>+55 (83) 98746-8188</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2025 Cauê Franco. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
