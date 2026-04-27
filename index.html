@@ -18,7 +18,7 @@
     <header class="header">
         <div class="container nav-container">
             <a href="#" class="logo">Cauê<span>.Dev</span></a>
-            <nav class="navbar">
+            <nav class="navbar" id="primary-nav">
                 <ul>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#sobre">Sobre</a></li>
@@ -27,22 +27,21 @@
                     <li><a href="#contato" class="btn-nav">Contato</a></li>
                 </ul>
             </nav>
-            <div class="menu-toggle">
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="primary-nav" aria-expanded="false">
                 <i class="fas fa-bars"></i>
-            </div>
+            </button>
         </div>
     </header>
 
     <section id="home" class="hero">
         <div class="container hero-content">
             <div class="hero-text">
-                <span class="badge">Backend & Automação</span>
                 <h1>Olá! Sou <span class="highlight">Cauê Franco</span></h1>
                 <h2>Desenvolvedor de Software</h2>
-                <p>Especialista em criar sistemas escaláveis, APIs robustas e automações inteligentes com IA Generativa.</p>
+                <p>Especialista em criar aplicações, sistemas escaláveis, APIs robustas e automações inteligentes com IA Generativa.</p>
                 <div class="hero-btns">
                     <a href="#projetos" class="btn btn-primary">Ver Projetos <i class="fas fa-arrow-right"></i></a>
-                    <a href="#contato" class="btn btn-outline">Falar comigo</a>
+                    <a href="#contato" class="btn btn-outline">Fale comigo</a>
                 </div>
                 
                 <div class="social-hero">
@@ -52,7 +51,7 @@
                 </div>
             </div>
             <div class="hero-img">
-                <img src="perfil.jpeg" alt="Foto de Cauê Franco">
+                <img src="foto-caue-dev01.png" alt="Foto de Cauê Franco">
             </div>
         </div>
     </section>
@@ -63,24 +62,55 @@
             <div class="about-content">
                 <div class="about-text">
                     <p>
-                        Sou um <strong>Desenvolvedor Backend</strong> focado em automação de processos e criação de sistemas escaláveis. 
-                        Atualmente graduando em Análise e Desenvolvimento de Sistemas pela UNIPÊ (2025–2027).
+                        Desenvolvedor de software com foco em backend, automação de processos e integração avançada de Inteligência
+                        Artificial. Possuo forte experiência prática com Python, Django e FastAPI, destacando-me na orquestração e
+                        aplicação de Large Language Models (LLMs) para o processamento de dados e criação de soluções de alto impacto
+                        para negócios.
                     </p>
                     <p>
-                        Minha paixão é conectar tecnologias para resolver problemas reais, utilizando Python, APIs REST e workflows inteligentes.
-                        Possuo nível intermediário de inglês e sou nativo em português.
+                        Atuo desde o levantamento de requisitos até a implementação, utilizando arquiteturas modernas
+                        (Clean Architecture) e bancos de dados relacionais (PostgreSQL, SQLite3). Vivência consolidada na construção
+                        de fluxos de Automação e RPA (N8n, Make) aliados à IA Generativa para otimização de operações comerciais
+                        e redução drástica de tempo operacional. Perfil focado na resolução de problemas, adaptabilidade e entrega de
+                        software como produto.
+                    </p>
+                    <p class="about-education">
+                        Formação acadêmica em <strong>Análise e Desenvolvimento de Sistemas</strong> pelo Unipê - Centro Universitário de João Pessoa
+                        (2025-2027), em João Pessoa - PB.
                     </p>
                     
                     <div class="skills-container">
-                        <h3>Minhas Habilidades</h3>
-                        <div class="skills-list">
-                            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
-                            <span class="skill-tag"><i class="fas fa-server"></i> Django</span>
-                            <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
-                            <span class="skill-tag"><i class="fas fa-globe"></i> API REST</span>
-                            <span class="skill-tag"><i class="fas fa-project-diagram"></i> N8n</span>
-                            <span class="skill-tag"><i class="fas fa-bolt"></i> Make</span>
-                            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+                        <h3>Habilidades Técnicas</h3>
+                        <div class="skills-groups">
+                            <div class="skills-group">
+                                <h4>Frameworks e Bibliotecas</h4>
+                                <div class="skills-list">
+                                    <span class="skill-tag">Django</span>
+                                    <span class="skill-tag">Django REST Framework</span>
+                                    <span class="skill-tag">FastAPI</span>
+                                    <span class="skill-tag">Node.js</span>
+                                    <span class="skill-tag">Express.js</span>
+                                    <span class="skill-tag">React</span>
+                                    <span class="skill-tag">Next.js</span>
+                                </div>
+                            </div>
+                            <div class="skills-group">
+                                <h4>Linguagens</h4>
+                                <div class="skills-list">
+                                    <span class="skill-tag">Python</span>
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">HTML</span>
+                                    <span class="skill-tag">CSS</span>
+                                </div>
+                            </div>
+                            <div class="skills-group">
+                                <h4>Bancos de Dados</h4>
+                                <div class="skills-list">
+                                    <span class="skill-tag">PostgreSQL</span>
+                                    <span class="skill-tag">SQLite3</span>
+                                    <span class="skill-tag">SQL</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -95,15 +125,32 @@
                 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">Out/2025 - Atual</div>
+                    <div class="timeline-date">Agosto/2025 - Outubro/2025</div>
                     <div class="timeline-content">
-                        <h3>Estagiário em Automação</h3>
+                        <h3>Estagiário em Desenvolvimento Backend</h3>
+                        <h4>Fábrica de Software UBTech Office / Unipê</h4>
+                        <p class="experience-meta"><strong>Local:</strong> João Pessoa - PB</p>
+                        <ul>
+                            <li>Desenvolvi o backend de um sistema de gestão operacional para a Polícia Militar da Paraíba utilizando Python e Django, centralizando informações críticas.</li>
+                            <li>Modelei e estruturei bancos de dados relacionais com PostgreSQL e SQLite3, garantindo integridade, segurança e performance no acesso aos dados institucionais.</li>
+                            <li>Apliquei boas práticas de versionamento de código utilizando Git, colaborando ativamente na evolução contínua da aplicação.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Outubro/2025 - Atual</div>
+                    <div class="timeline-content">
+                        <h3>Estagiário em Automação e TI</h3>
                         <h4>GeniAI</h4>
-                        <p>
-                            Responsável por todo o ciclo de automação, da análise ao desenvolvimento.
-                            Trabalho ativamente com <strong>IA Generativa no N8n</strong>, integrações via APIs e Webhooks.
-                            Gerenciamento de contas WABA (WhatsApp Business API) e organização de portfólios digitais.
-                        </p>
+                        <p class="experience-meta"><strong>Local:</strong> João Pessoa - PB</p>
+                        <ul>
+                            <li>Projetei e implementei fluxos completos de automação e RPA utilizando N8n e Make, otimizando a eficiência de processos operacionais ponta a ponta.</li>
+                            <li>Desenvolvi integrações complexas via APIs REST e Webhooks, conectando múltiplos sistemas e garantindo a sincronização de dados em tempo real.</li>
+                            <li>Integrei soluções de IA Generativa aos fluxos de automação no N8n, potencializando análises e respostas automatizadas.</li>
+                            <li>Administrei e configurei contas WABA (WhatsApp Business API), melhorando a estrutura de comunicação e a organização de portfólios digitais da empresa.</li>
+                        </ul>
                     </div>
                 </div>
 
@@ -113,22 +160,34 @@
 
     <section id="projetos" class="section">
         <div class="container">
-            <h2 class="section-title">Meus Projetos</h2>
+            <h2 class="section-title">Projetos em Destaque</h2>
             <div class="projects-grid">
                 
                 <article class="project-card">
                     <div class="card-header">
-                        <i class="fas fa-bread-slice project-icon"></i>
-                        <h3>Gerenciador de Produtos</h3>
-                        <span>Bakery API</span>
+                        <i class="fas fa-scale-balanced project-icon"></i>
+                        <h3>LegalTech Contract Governance Platform</h3>
+                        <span>SaaS - Projeto Freelance</span>
                     </div>
                     <div class="card-body">
-                        <p>Aplicação backend para gestão eficiente de inventário de padaria. Inclui CRUD completo e conversão de valores (Real/Dólar) em tempo real.</p>
-                        <ul class="tech-stack">
-                            <li>Python</li>
-                            <li>Django REST</li>
-                            <li>SQLite3</li>
-                        </ul>
+                        <p>
+                            Construí uma plataforma SaaS sob medida para a gestão e análise de contratos, focada na expansão de franquias da
+                            Lavanderia 60 Minutos. Desenvolvi o backend com FastAPI e o frontend com Next.js utilizando arquitetura limpa
+                            (domain, application, infrastructure) em monorepo para garantir alta escalabilidade. Implementei pipelines
+                            avançados de IA com integração robusta de LLMs para a ingestão e processamento de documentos jurídicos. A
+                            inteligência artificial foi configurada para extrair automaticamente cláusulas, marcos críticos e alertas de risco,
+                            exibindo os pontos de atenção de forma clara. Esta solução reduziu em cerca de 70% o tempo operacional gasto
+                            por advogados na análise e revisão dos contratos.
+                        </p>
+                        <div class="tech-stack-block">
+                            <h4 class="tech-stack-title">Principais tecnologias usadas</h4>
+                            <ul class="tech-stack">
+                                <li>FastAPI</li>
+                                <li>Next.js</li>
+                                <li>Clean Architecture</li>
+                                <li>LLMs</li>
+                            </ul>
+                        </div>
                     </div>
                     <div class="card-footer">
                         <a href="https://github.com/cauedev30" target="_blank" class="btn-link">Ver no GitHub <i class="fas fa-external-link-alt"></i></a>
@@ -137,20 +196,57 @@
 
                 <article class="project-card">
                     <div class="card-header">
-                        <i class="fas fa-robot project-icon"></i>
+                        <i class="fas fa-diagram-project project-icon"></i>
                         <h3>Automação de Leads</h3>
-                        <span>N8n Workflow</span>
+                        <span>N8n Workflow Middleware</span>
                     </div>
                     <div class="card-body">
-                        <p>Workflow middleware para processamento, validação via script JS e roteamento de leads. Integração entre Forms, Google Sheets e Gmail.</p>
-                        <ul class="tech-stack">
-                            <li>N8n</li>
-                            <li>JavaScript</li>
-                            <li>Google APIs</li>
-                        </ul>
+                        <p>
+                            Desenvolvi um middleware de automação para captura e roteamento de leads utilizando o N8n. Implementei regras
+                            de validação customizadas em JavaScript e criei integrações fluídas com Google Sheets e Gmail para estruturação
+                            de dados e follow-up automatizado, aumentando a taxa de conversão do fluxo de aquisição.
+                        </p>
+                        <div class="tech-stack-block">
+                            <h4 class="tech-stack-title">Principais tecnologias usadas</h4>
+                            <ul class="tech-stack">
+                                <li>N8n</li>
+                                <li>JavaScript</li>
+                                <li>Google Sheets</li>
+                                <li>Gmail</li>
+                            </ul>
+                        </div>
                     </div>
                     <div class="card-footer">
-                        <a href="https://github.com/cauedev30" target="_blank" class="btn-link">Ver Repositório <i class="fas fa-external-link-alt"></i></a>
+                        <a href="https://github.com/cauedev30" target="_blank" class="btn-link">Ver no GitHub <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="card-header">
+                        <i class="fas fa-film project-icon"></i>
+                        <h3>Gerenciador de Filmes</h3>
+                        <span>Full-Stack React &amp; Express</span>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            Desenvolvi uma aplicação web full-stack para gestão de catálogo de filmes e elenco. Estruturei o backend em Node.js
+                            com Express.js e Sequelize (ORM), aplicando arquitetura em camadas e middlewares de validação customizados.
+                            No frontend, construí uma interface responsiva utilizando React (Vite) e Bootstrap, consumindo os endpoints
+                            via Axios. Modelei o banco de dados relacional (SQLite) implementando relacionamentos de muitos-para-muitos
+                            (N:N), garantindo integridade na persistência de dados.
+                        </p>
+                        <div class="tech-stack-block">
+                            <h4 class="tech-stack-title">Principais tecnologias usadas</h4>
+                            <ul class="tech-stack">
+                                <li>React</li>
+                                <li>Node.js</li>
+                                <li>Express.js</li>
+                                <li>SQLite</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/cauedev30" target="_blank" class="btn-link">Ver no GitHub <i class="fas fa-external-link-alt"></i></a>
                     </div>
                 </article>
 
@@ -161,7 +257,7 @@
     <section id="contato" class="section bg-light">
         <div class="container contact-container">
             <h2 class="section-title">Vamos Conversar?</h2>
-            <p>Estou disponível para novos projetos e oportunidades na área de backend e automação.</p>
+            <p>Estou disponível para novos projetos e oportunidades. Entre em contato!</p>
             
             <div class="contact-cards">
                 <a href="mailto:cauefranco01@gmail.com" class="contact-card">
@@ -193,14 +289,10 @@
 
     <footer>
         <div class="container footer-content">
-            <p>&copy; 2025 Cauê Franco. Todos os direitos reservados.</p>
-            <div class="footer-links">
-                <a href="#home">Home</a>
-                <a href="#projetos">Projetos</a>
-                <a href="#contato">Contato</a>
-            </div>
+            <p>&copy; 2026 Cauê Franco. Todos os direitos reservados.</p>
         </div>
     </footer>
 
+    <script src="app.js"></script>
 </body>
 </html>
